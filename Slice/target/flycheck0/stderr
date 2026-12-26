@@ -1,0 +1,4 @@
+    Checking Slice v0.1.0 (/home/adityasanyal1996/rust_projects/Slice)
+error: could not compile `Slice` (bin "Slice" test) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `Slice` (bin "Slice") due to 2 previous errors
